@@ -12,34 +12,6 @@ Kalceria is a digital platform and interactive community space designed for auto
 
 The platform architecture bridges client-side state transitions with a decoupled backend service layer. Through custom telemetry visualizations, interactive mapping, and hardware-accelerated rendering pipelines, Kalceria provides automotive communities with a shared hub for meetups, morning drives, track days, and discussions.
 
-## Interactive System Walkthroughs
-
-### Desktop Landing Experience
-
-Demonstration of the entry preloader, viewport transitions, three-dimensional vehicle inspection, and responsive sections across the primary landing interface.
-
-<div align="center">
-  <img src="docs/assets/demos/kalceria-landing.gif" width="100%" alt="Desktop Landing Experience Walkthrough" />
-  <p><em>Desktop landing experience walkthrough</em></p>
-</div>
-
-### Tactical Map and Parallel Event Telemetry
-
-Demonstration of the spatial telemetry interface, featuring the startup sequence, parallel multi-event card exploration, and live multimedia feeds.
-
-<div align="center">
-  <img src="docs/assets/demos/kalceria-map.gif" width="100%" alt="Tactical Map Telemetry and Parallel Event Popups Walkthrough" />
-  <p><em>Tactical map telemetry and parallel event popups walkthrough</em></p>
-</div>
-
-### Mobile Viewport Architecture
-
-Demonstration of the touch-first mobile interface, adaptive sliding drawer telemetry, and compact navigation HUD.
-
-<div align="center">
-  <img src="docs/assets/demos/kalceria-mobile.gif" width="60%" alt="Mobile Responsive Layout Walkthrough" />
-  <p><em>Mobile responsive layout walkthrough</em></p>
-</div>
 
 ## Technical Stack
 
